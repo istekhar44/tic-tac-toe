@@ -1,11 +1,11 @@
-let boxes = document.querySelectorAll(".box");
+        let boxes = document.querySelectorAll(".box");
         let reset = document.querySelector(".reset");
         let newGameBtn = document.querySelector("#new-btn");
         let newGameBtnPopup = document.querySelector("#new-btn-popup");
         let msgContainer = document.querySelector(".msg-container");
         let msg = document.querySelector("#msg"); // Fixed: was 'meg'
 
-        let turnO = true; // turnX turnO
+        let turnO = true; // turnX turnO  start for the true
 
         const winPatterns = [
             [0, 1, 2],
@@ -18,7 +18,7 @@ let boxes = document.querySelectorAll(".box");
             [6, 7, 8],
         ];
 
-        const resetGame = () => {
+        const resetGame = () => {     //Arrow function
             turnO = true;
             enableBoxes();
             msgContainer.classList.add("hide");
